@@ -1,78 +1,155 @@
-AI-POWERED SMART POULTRY FARM MONITORING AND INTELLIGENT SECURITY SYSTEM
-An Advanced Computer Vision Approach for Automated Hen Counting and Intruder Detection
-Project Domain: Artificial Intelligence | Machine Learning | Deep Learning | Computer Vision | Smart Agriculture
+# 🐔 PoultryAI – AI-Based Poultry Farm Monitoring System
 
-ABOUT THE PROJECT
-The AI-Powered Smart Poultry Farm Monitoring and Intelligent Security System is an innovative technology solution designed to enhance poultry farm management through artificial intelligence and computer vision.
+### Smart Poultry Farm Monitoring Using Computer Vision and Deep Learning
 
-The project focuses on automating poultry surveillance by identifying and counting hens while detecting potential intruders through intelligent object detection techniques.
+[🚀 **LIVE DEMO – Try PoultryAI Here**](https://gpzd2mfzchwmgcnryzknjr.streamlit.app/)
 
-By integrating deep learning algorithms with computer vision, the system aims to minimize manual observation, improve monitoring efficiency, and provide a smarter approach to poultry farm security.
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gpzd2mfzchwmgcnryzknjr.streamlit.app/)
 
-PROJECT VISION
-To develop an intelligent and automated poultry monitoring solution that combines artificial intelligence, visual recognition, and smart surveillance to support modern agricultural practices.
+---
 
-CORE CAPABILITIES
-Intelligent Hen Identification
+## 📌 Project Overview
 
-Automatically identifies hens from visual input using a trained object detection model.
+**PoultryAI** is an AI-powered poultry farm monitoring system designed to automate hen detection, counting, object tracking, and intruder identification using Computer Vision and Deep Learning.
 
-Automated Population Monitoring
+The system processes uploaded farm videos, detects and tracks hens, identifies potential intruders, and generates annotated output videos with useful monitoring information.
 
-Provides hen-counting functionality to support poultry population observation and management.
+It aims to reduce manual monitoring efforts and support smarter poultry farm management.
 
-Smart Intruder Detection
+## ✨ Key Features
 
-Identifies potential intruders based on the object categories learned by the trained detection model.
+- 🐔 **Automatic Hen Detection:** Detects hens using a custom-trained YOLO model.
+- 🔢 **Hen Counting:** Counts detected hens in video frames.
+- 🎯 **Object Tracking:** Tracks individual detected objects using ByteTrack.
+- 🚨 **Intruder Detection:** Identifies people, cats, and dogs using the YOLO COCO model.
+- 🎥 **Video Processing:** Upload and analyze poultry farm videos.
+- 📊 **Analytics Dashboard:** Displays monitoring information and detection statistics.
+- 📥 **Download Results:** Download processed videos with detection annotations.
+- 🌐 **Web-Based Application:** Access the application through a public web browser.
 
-Computer Vision Analysis
+## 🛠️ Technologies Used
 
-Processes visual information using advanced image processing and object recognition techniques.
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| Streamlit | Web application |
+| YOLO (Ultralytics) | Object detection |
+| ByteTrack | Object tracking |
+| OpenCV | Video processing |
+| NumPy | Numerical operations |
+| Pandas | Data handling |
 
-Interactive Monitoring Dashboard
+## 🧠 AI Models
 
-Provides an accessible dashboard for viewing detection outputs and monitoring results.
+**1. Custom Hen Detection Model**
+- Model: `hen_best.pt`
+- Used for detecting and counting hens in poultry farm videos.
 
-TECHNOLOGY AND TOOLS
-Python – Application development and implementation.
-YOLO – Deep learning-based object detection.
-OpenCV – Computer vision and image processing.
-Streamlit – Interactive web application development.
-NumPy – Numerical computation.
-Pandas – Data processing and management.
-SYSTEM IMPLEMENTATION
-The system follows an AI-based visual monitoring process. Input images or videos are processed through computer vision techniques and analyzed using a trained object detection model.
+**2. YOLOv8 Model**
+- Model: `yolov8n.pt`
+- Used for identifying supported COCO objects, including people, cats, and dogs.
 
-The detected objects are classified according to the model's trained categories. The application then presents hen-counting and potential intruder-detection results through an interactive dashboard.
+## ⚙️ System Workflow
 
-SIGNIFICANCE OF THE PROJECT
-This project demonstrates how artificial intelligence can be applied to real-world agricultural challenges.
+1. Upload a poultry farm video.
+2. Load the trained YOLO detection models.
+3. Process video frames using computer vision.
+4. Detect hens and potential intruders.
+5. Track detected objects using ByteTrack.
+6. Generate annotated video output.
+7. Display monitoring information and analytics.
+8. Download the processed video.
 
-It provides a foundation for reducing repetitive manual monitoring activities, supporting farm surveillance, and exploring intelligent livestock management solutions.
+## 📂 Project Structure
 
-FUTURE SCOPE
-Integration with real-time CCTV surveillance systems.
-Automated security alerts and notifications.
-Advanced poultry activity analysis.
-Historical monitoring and reporting.
-Cloud-based monitoring and data management.
-Enhanced detection through larger and more diverse datasets.
-PROJECT APPLICATIONS
-Smart poultry farm management.
-Automated livestock surveillance.
-Agricultural automation.
-Intelligent farm security.
-AI-powered animal monitoring.
-LIVE PROJECT
-Live Application:
-https://gpzd2mfzchwmgcnryzknjr.streamlit.app/
+```text
+PoultryAI/
+│
+├── app.py
+├── hen_best.pt
+├── yolov8n.pt
+├── requirements.txt
+├── README.md
+│
+└── other project files
+```
 
-GitHub Source Code:
+## 💻 Installation and Setup
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Manu701970/AI_Based-Poultry-Farm-Monitoring-Hen-Counting-and-Intruder-Detection-System-.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd AI_Based-Poultry-Farm-Monitoring-Hen-Counting-and-Intruder-Detection-System-
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 6. Run the application
+
+```bash
+streamlit run app.py
+```
+
+The application will open in your browser.
+
+## 🌐 Live Application
+
+Try the deployed application:
+
+**https://gpzd2mfzchwmgcnryzknjr.streamlit.app/**
+
+No local installation is required to try the hosted application. Availability and processing performance depend on the hosting service.
+
+## 🔮 Future Enhancements
+
+- Real-time poultry farm camera monitoring.
+- Improved intruder detection with custom-trained models.
+- Hen health and activity monitoring.
+- Abnormal behavior detection.
+- Automated alerts and notifications.
+- Cloud-based poultry farm analytics.
+
+## 🎯 Project Objective
+
+The main objective of PoultryAI is to develop an intelligent poultry farm monitoring solution that combines Artificial Intelligence, Deep Learning, and Computer Vision to improve monitoring efficiency and reduce manual work.
+
+## 👨‍💻 Developer
+
+**Manu S.**
+
+Computer Science and Engineering Student
+
+Ambedkar Institute of Technology, Bengaluru
+
+**Areas of Interest:** Artificial Intelligence, Machine Learning, Computer Vision, and Software Development.
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+**GitHub Repository:**  
 https://github.com/Manu701970/AI_Based-Poultry-Farm-Monitoring-Hen-Counting-and-Intruder-Detection-System-
-
-DEVELOPED BY
-Manu S MANU
-
-GitHub: https://github.com/Manu701970
-
-INNOVATING POULTRY FARMING THROUGH ARTIFICIAL INTELLIGENCE AND COMPUTER VISION.
